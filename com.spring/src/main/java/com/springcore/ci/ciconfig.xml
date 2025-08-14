@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean class="com.springcore.ci.Certi" name="cer">
+		<constructor-arg value="Android using kotlin" />
+	</bean>
+
+
+	<bean id="person" class="com.springcore.ci.Person">
+		<constructor-arg value="Pooja" />
+		<constructor-arg value="12" type="int" />
+		<constructor-arg ref="cer" />
+	</bean>
+	
+	<bean id="add" class="com.springcore.ci.Addition">
+		<constructor-arg value="21" />
+		<constructor-arg value="34" />
+	</bean>
+
+</beans>
+
+

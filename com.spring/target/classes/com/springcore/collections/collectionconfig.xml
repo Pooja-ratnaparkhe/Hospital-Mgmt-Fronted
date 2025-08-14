@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+
+
+	<!-- Definition for the Student bean -->
+	<bean name="emp1" class="com.springcore.collections.Emp">
+		
+		<property name="name" value="Radhe" />
+
+		<property name="phones">
+			<list>
+				<value>31234122</value>
+				<value>23232</value>
+				<value>4135</value>
+			</list>
+		</property>
+
+
+		<property name="address">
+			<set>
+				<value>Delhi</value>
+				<value>Mumbai</value>
+				<value>null</value>
+			</set>
+		</property>
+
+		<property name="cources">
+			<map>
+				<entry key="java" value="2months" />
+				<entry key="c" value="1months" />
+				<entry key="c++" value="3months" />
+			</map>
+		</property>
+	</bean>
+
+</beans>
